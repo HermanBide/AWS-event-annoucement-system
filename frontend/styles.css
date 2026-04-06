@@ -1,0 +1,120 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     background: #F5F5F5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    /* padding: 20px; */
+     padding: 30px 20px;
+     background: #F5F5F5;
+ */
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    /////////
+      margin-bottom: 10px;
+}
+
+h1 {
+    color: #333;
+   margin-bottom: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+   padding: 30px 25px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+     /* KEY FIX: center content */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* .card:hover {
+    transform: translateY(-3px);
+} */
+
+
+.card h2 {
+    margin-bottom: 15px;
+    color: #222;
+    text-align: center;
+}
+
+/* Form wrapper for better alignment */
+.card input,
+.card textarea,
+.card button {
+    width: 90%;           /* not full width anymore */
+    max-width: 350px;     /* prevents stretching */
+}
+
+/* input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+} */
+
+/* Inputs */
+input, textarea {
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    background: #fafafa;
+    font-size: 14px;
+}
+
+textarea {
+    height: 80px;
+    resize: none;
+}
+
+button {
+  padding: 12px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+.events-section {
+    margin-top: 40px;
+}
+
+.event-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+p {
+    font-size: 14px;
+}

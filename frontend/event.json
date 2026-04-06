@@ -1,0 +1,12 @@
+[
+    {
+        "title": "Tech Meetup",
+        "description": "Discuss cloud and serverless architecture",
+        "date": "2026-05-01"
+    },
+    {
+        "title": "AWS Workshop",
+        "description": "Hands-on with Lambda and API Gateway",
+        "date": "2026-05-10"
+    }
+]

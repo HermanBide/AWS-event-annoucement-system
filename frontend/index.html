@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Notification System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📢 Event Announcement System</h1>
+            <p>Subscribe to get notified or create new events</p>
+        </header>
+
+        <div class="grid">
+
+            <!-- Subscription Card -->
+            <div class="card">
+                <h2>Subscribe</h2>
+                <input type="email" id="email" placeholder="Enter your email">
+                <button onclick="subscribe()">Subscribe</button>
+                <p id="subMsg"></p>
+            </div>
+
+            <!-- Create Event Card -->
+            <div class="card">
+                <h2>Create Event</h2>
+                <input type="text" id="title" placeholder="Event Title">
+                <textarea id="description" placeholder="Event Description"></textarea>
+                <input type="date" id="date">
+                <button onclick="createEvent()">Create Event</button>
+                <p id="eventMsg"></p>
+            </div>
+
+        </div>
+
+        <!-- Event List -->
+        <div class="events-section">
+            <h2>Upcoming Events</h2>
+            <div id="events"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
