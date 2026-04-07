@@ -1,5 +1,7 @@
-const SUBSCRIBE_API_URL = "https://your-api-id.execute-api.region.amazonaws.com/subscribe";
-const CREATE_EVENT_API_URL = "https://your-api-id.execute-api.region.amazonaws.com/create-event";
+const BASE_API = "https://r1g0f1ij7c.execute-api.us-west-1.amazonaws.com"
+
+const SUBSCRIBE_API_URL = `${BASE_API}/subscribe`;
+const CREATE_EVENT_API_URL = `${BASE_API}/create-event`;
 
 // Subscribe Function
 async function subscribe() {
@@ -16,7 +18,7 @@ async function subscribe() {
 }
 
 // Create Event Function
-async function createEvent() {
+async function createNewEvent() {
     const title = document.getElementById("title").value;
     const description = document.getElementById("description").value;
     const date = document.getElementById("date").value;

@@ -3,5 +3,9 @@ output "website_url" {
 }
 
 output "aws_sns_topic" {
- value = aws_sns_topic.event_notification.arn
+ value = aws_sns_topic.event_notifications
 } 
+
+output "api_endpoint" {
+  value = aws_apigatewayv2_api.http_api.api_endpoint
+}
